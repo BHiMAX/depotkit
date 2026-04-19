@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id             = "depotkit"
+version        = "2.0.1"
+name           = "DepotKit"
+tagline        = "Collect & organise all external assets in your .blend file"
+maintainer     = "BHiMAX"
+type           = "add-on"
+
+blender_version_min = "4.2.0"
+
+license        = ["SPDX:GPL-3.0-or-later"]
+website        = "https://github.com/BHiMAX/depotkit"
+category       = "Scene"
+
+[build]
+paths_exclude_pattern = ["*.pyc", "__pycache__/", ".DS_Store", "Thumbs.db"]
+
+[permissions]
+files = "Reads and writes texture files from disk"
